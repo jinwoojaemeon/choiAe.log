@@ -1,0 +1,2 @@
+export { IdolBadge } from './IdolBadge';
+
